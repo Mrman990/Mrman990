@@ -1,18 +1,18 @@
-# Hai, aku [Nama Panggilan] 👋
+# Hai, aku Huwaiza Ahmad 👋
 
-[Mahasiswa/Pelajar/Developer] yang suka ngoding dan membuat project dengan Java, C++, dan Python.
+Mahasiswa Informatika di **Institut Teknologi Kalimantan** yang suka ngoding dan membuat project dengan Java, C++, Python, dan Godot.
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot-478CBF?logo=godotengine&logoColor=white)
 
 ## Tentang Aku
 
-- 🎓 Sedang belajar [jurusan/bidang]
-- 🌱 Lagi mendalami [topik yang sedang dipelajari]
-- 📫 Kontak: [email atau link sosial media]
+- 🎓 Sedang belajar Informatika di Institut Teknologi Kalimantan
+- 🌱 Lagi mendalami AI dan jaringan
+- 📫 Kontak: huwaiza2
 
 ## Project Pilihan
 
-- [Nama Project 1](https://github.com/Mrman990/nama-repo): deskripsi singkat
-- [Nama Project 2](https://github.com/Mrman990/nama-repo): deskripsi singkat
+Segera hadir 🚀
