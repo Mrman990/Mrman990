@@ -1,12 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Huwaiza%20Ahmad&fontSize=48&fontColor=ffffff&animation=fadeIn" width="100%" />
 
-<div align="center">
-
-<img src="profile.png" alt="Huwaiza Ahmad" width="260" />
-
-Mahasiswa yang suka ngoding.
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Mahasiswa+Informatika;AI+%26+Jaringan;Game+Dev+dengan+Godot)](https://github.com/Mrman990)
 
 ![ITK](https://img.shields.io/badge/Informatika-Institut_Teknologi_Kalimantan-0B5FA5)
 
