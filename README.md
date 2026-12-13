@@ -13,7 +13,7 @@ A developer who is still learning and exploring the world of coding, while study
 - 🌱 Currently diving deeper into ![AI](https://img.shields.io/badge/AI-FF6F00?logo=tensorflow&logoColor=white) and ![Computer Network](https://img.shields.io/badge/Computer_Network-0A66C2?logo=cisco&logoColor=white)
 - 📫 Contact: [![Instagram](https://img.shields.io/badge/Instagram-@huwaiza2-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/huwaiza2)
 
-## Featured Projects
+## Projects
 
 ### 🖥️ [JackOS](https://github.com/Mrman990/JackOS)
 
