@@ -1,13 +1,11 @@
-### Hai, aku Waiza 👋
-Seorang developer yang sedang belajar tentang dunia coding.
-![ITK](https://img.shields.io/badge/Informatika-Institut_Teknologi_Kalimantan-0B5FA5)
+# Hai, aku Huwaiza Ahmad 👋
+Developer yang masih belajar menjelajahi dunia coding, sambil kuliah Informatika dan bikin project seru. 🚀
 
+![ITK](https://img.shields.io/badge/Informatika-Institut_Teknologi_Kalimantan-0B5FA5)
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Godot](https://img.shields.io/badge/Godot-478CBF?logo=godotengine&logoColor=white)
-
-</div>
 
 ## Tentang Aku
 
@@ -17,6 +15,8 @@ Seorang developer yang sedang belajar tentang dunia coding.
 
 ## Project Pilihan
 
+<img align="right" width="150" alt="Huwaiza Ahmad" src="https://github.com/user-attachments/assets/7a32315f-3dfa-4019-a516-6a89af5da7eb" />
+
 ### 🖥️ [JackOS](https://github.com/Mrman990/JackOS)
 
 ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
@@ -24,6 +24,8 @@ Seorang developer yang sedang belajar tentang dunia coding.
 ![Assembly](https://img.shields.io/badge/Assembly-6E4C13)
 
 Sistem operasi edukasi x86 32-bit bare-metal yang dibangun dari nol dan dijalankan di QEMU. Fitur utamanya: thread dan preemptive scheduler (Round Robin), mutex, heap allocator, penyimpanan persisten ATA, proteksi mode USER/KERNEL, dan aplikasi inventory interaktif. Dibuat sebagai tugas besar mata kuliah Sistem Operasi.
+
+<br clear="right" />
 
 ### 🏦 [Banking-system](https://github.com/Mrman990/Banking-system)
 
