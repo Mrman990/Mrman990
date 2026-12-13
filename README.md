@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hai, aku [Nama Panggilan] 👋
 
-<!--
-**Mrman990/Mrman990** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[Mahasiswa/Pelajar/Developer] yang suka ngoding dan membuat project dengan Java, C++, dan Python.
 
-Here are some ideas to get you started:
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tentang Aku
+
+- 🎓 Sedang belajar [jurusan/bidang]
+- 🌱 Lagi mendalami [topik yang sedang dipelajari]
+- 📫 Kontak: [email atau link sosial media]
+
+## Project Pilihan
+
+- [Nama Project 1](https://github.com/Mrman990/nama-repo): deskripsi singkat
+- [Nama Project 2](https://github.com/Mrman990/nama-repo): deskripsi singkat
