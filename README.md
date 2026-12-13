@@ -4,6 +4,8 @@
 
 <img src="profile.png" alt="Huwaiza Ahmad" width="260" />
 
+Mahasiswa yang suka ngoding.
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Mahasiswa+Informatika;AI+%26+Jaringan;Game+Dev+dengan+Godot)](https://github.com/Mrman990)
 
 ![ITK](https://img.shields.io/badge/Informatika-Institut_Teknologi_Kalimantan-0B5FA5)
@@ -37,12 +39,3 @@ Sistem operasi edukasi x86 32-bit bare-metal yang dibangun dari nol dan dijalank
 ![Maven](https://img.shields.io/badge/Maven-C71A36?logo=apachemaven&logoColor=white)
 
 Aplikasi sistem perbankan sederhana berbasis Java dengan Maven.
-
-## Statistik GitHub
-
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=Mrman990&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Mrman990&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
