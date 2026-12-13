@@ -1,5 +1,5 @@
-
-
+### Hai, aku Waiza 👋
+Seorang developer yang sedang belajar tentang dunia coding.
 ![ITK](https://img.shields.io/badge/Informatika-Institut_Teknologi_Kalimantan-0B5FA5)
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
